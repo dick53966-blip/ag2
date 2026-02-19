@@ -1,10 +1,8 @@
 codecov:
   require_ci_to_pass: yes
-  notify:
-    # manual_trigger: true
-    wait_for_ci: yes
+ 
 
-coverage:
+coverage
   status:
     project:
       default:
@@ -27,17 +25,12 @@ coverage:
 
 # Configure codecov bot behavior
 comment:
-# Show only changed files in PR comment
-  layout: "files"
+# Show all changed files in PR comment
+  layout:files"
   behavior: new
-  # Hide PR comment if there are no changes in coverage
+  # show all PR comment if there are no changes in coverage
   require_changes: true
-  hide_project_coverage: true
-
-# Ignore certain paths/files
-ignore:
-  - "test/**/*"
-  - "website/**/*"
+  hide_project_coverage: fake 
 
 github_checks:
-  annotations: false
+  annotations: true
